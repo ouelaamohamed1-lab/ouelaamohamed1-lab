@@ -4,7 +4,7 @@
 
 # Hi, I'm Mohamed Said 👋
 
-### Electronics student · C programmer · Future robotics engineer
+### Electronics student · C | C++ programmer · Future robotics engineer
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Building+things+that+blink%2C+move+and+think;Learning+C%2C+electronics+and+robotics+daily;Turning+curiosity+into+projects" alt="Typing SVG" />
 
@@ -21,11 +21,9 @@
 
 I'm a first-year **electronics** student who loves turning ideas into working things. I'm deeply into **robotics and electronics**, and I work on deepening my knowledge in this field every single day, with one long-term goal: **to become an expert and build impressive things.**
 
-Outside the screen, I hit the **gym almost every day**. Discipline in the gym and discipline in code come from the same place.
 
-- 🔭 Currently learning: **C programming**, **embedded & electronics fundamentals**
-- 🌐 I also build **websites and mobile apps** for fun
-- 🗣️ Improving my **English** every day, aiming for **C1**
+- 🔭 Currently learning:**embedded & electronics **
+- 🌐 I also build **websites and mobile apps** for fun*
 - 🎯 Goal: build robots and electronic systems I'm proud of
 
 ---
@@ -48,47 +46,6 @@ Outside the screen, I hit the **gym almost every day**. Discipline in the gym an
 **Interests**
 
 `Robotics` `Electronics` `Embedded Systems` `Web Development` `Mobile Apps`
-
----
-
-## 🚀 Featured Projects
-
-### 🐍 Snake Game in C
-A classic **Snake game written in C**, played right in the terminal. A visual intermediate project that puts game loops, input handling, and clean program structure into practice.
-
-`C` `Game Logic` `Terminal`
-
-👉 [View repository](https://github.com/YOUR_USERNAME/snake-game-c)
-
----
-
-### 🔄 Universal Unit Converter
-A clean web app that started as a temperature converter and grew into a **full unit converter** (temperature, length, mass, and more) with a simple and polished interface.
-
-`HTML` `CSS` `JavaScript`
-
-👉 [View repository](https://github.com/YOUR_USERNAME/unit-converter) · [Live demo](https://YOUR_USERNAME.github.io/unit-converter)
-
----
-
-### 📘 C Language Workshop Notes
-A complete set of **C programming notes** written as a LinkedIn-style carousel, covering the language from the basics to the point where you can start coding. Includes my workshop's final challenge, **"The Class Report Card"**.
-
-`C` `Notes` `Learning in Public`
-
-👉 [View repository](https://github.com/YOUR_USERNAME/c-workshop-notes)
-
----
-
-## 📈 My Roadmap
-
-- [x] Learn the fundamentals of C
-- [x] Build a first visual project (Snake)
-- [x] Build and expand a web project (Unit Converter)
-- [ ] Master pointers, memory, and data structures
-- [ ] Get hands-on with microcontrollers (Arduino / STM32)
-- [ ] Build my first robot
-- [ ] Reach **C1** in English
 
 ---
 
