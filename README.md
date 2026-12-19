@@ -4,7 +4,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D1FF&center=true&vCenter=true&width=650&lines=Writing+firmware+in+C+and+C%2B%2B;Building+robots+that+sense+and+react;Prototyping+circuits+from+breadboard+to+code;Electronics+student+%7C+Wameedh+Club)](https://git.io/typing-svg)
 
-![Profile views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile+views&color=00d1ff&style=for-the-badge)
+![Profile views](https://komarev.com/ghpvc/?username=ouelaamohamed1-lab&label=Profile+views&color=00d1ff&style=for-the-badge)
 
 </div>
 
@@ -37,7 +37,7 @@ Engineer me = {
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=c,cpp,arduino,py,html,css,js&theme=dark" /><br><br>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,notion&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
 
 </div>
 
@@ -48,9 +48,10 @@ Engineer me = {
 | Area | What I work with |
 |---|---|
 | **Digital I/O** | GPIO, LEDs, buttons, current-limiting resistors |
+| **Interrupts** | Interrupt-driven sensor handling |
 | **Analog** | ADC reading, potentiometers |
-| **Actuators** | PWM, servo motors, DC motors |
-| **Sensors** | DHT11 (temperature and humidity), IR line sensors |
+| **Actuators** | PWM, servo motors, DC motors with L298N driver |
+| **Sensors** | IR line sensors, DHT11 (temperature and humidity) |
 | **Prototyping** | Breadboard circuits, Wokwi simulation |
 | **Firmware** | Arduino framework, C/C++ |
 
@@ -62,18 +63,18 @@ Engineer me = {
 
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME/YOUR_REPO">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_REPO&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/ouelaamohamed1-lab/line-follower-robot-with-Arduino">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ouelaamohamed1-lab&repo=line-follower-robot-with-Arduino&theme=tokyonight&hide_border=true" />
 </a>
-<a href="https://github.com/YOUR_USERNAME/YOUR_REPO">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_REPO&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/ouelaamohamed1-lab/DupFinder">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ouelaamohamed1-lab&repo=DupFinder&theme=tokyonight&hide_border=true" />
 </a>
 <br>
-<a href="https://github.com/YOUR_USERNAME/YOUR_REPO">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_REPO&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/ouelaamohamed1-lab/snake-game">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ouelaamohamed1-lab&repo=snake-game&theme=tokyonight&hide_border=true" />
 </a>
-<a href="https://github.com/YOUR_USERNAME/YOUR_REPO">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_REPO&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/ouelaamohamed1-lab/Unit-conversion">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ouelaamohamed1-lab&repo=Unit-conversion&theme=tokyonight&hide_border=true" />
 </a>
 
 </div>
@@ -82,11 +83,10 @@ Engineer me = {
 <summary><b>📂 Project details (click to expand)</b></summary>
 <br>
 
-- 🚗 **Line Follower Robot**: IR sensors read the track, firmware adjusts motor speeds in real time to stay on the line.
-- 🌡️ **Temperature & Humidity Monitor**: Arduino + DHT11 reading and displaying environmental data.
-- 🎛️ **Potentiometer-Controlled Servo**: analog input mapped to servo angle (simulated in Wokwi).
-- 💡 **LED Circuit**: first breadboard build with resistor sizing and Arduino control.
-- 🐍 **Snake Game in C**: terminal game written to master C fundamentals.
+- 🚗 **Line Follower Robot**: Arduino, 3 IR sensors and an L298N motor driver. Interrupt-driven control, tuned to reduce oscillation.
+- 🧹 **DupFinder**: fast command-line tool in C that finds duplicate files by content (not by name) and safely removes extra copies. Works on Windows, Linux and macOS.
+- 🐍 **Snake Game**: terminal game written in C to master the fundamentals.
+- 🔄 **Unit Converter**: web app for converting temperature and other units.
 
 </details>
 
@@ -96,12 +96,12 @@ Engineer me = {
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ouelaamohamed1-lab&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ouelaamohamed1-lab&layout=compact&theme=tokyonight&hide_border=true" />
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=ouelaamohamed1-lab&theme=tokyonight&hide_border=true" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ouelaamohamed1-lab&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
 </div>
 
