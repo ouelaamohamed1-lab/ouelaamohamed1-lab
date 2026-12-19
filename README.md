@@ -1,62 +1,64 @@
-[README (1).md](https://github.com/user-attachments/files/34757711/README.1.md)
+<h1 align="center">Hi, I'm Mohamed Said 👋</h1>
+<h3 align="center">Electronics student · Embedded Systems & Robotics enthusiast</h3>
 
-<div align="center">
-
-# Hi, I'm Mohamed Said 👋
-
-### Electronics student · C | C++ programmer · Future robotics engineer
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Building+things+that+blink%2C+move+and+think;Learning+C%2C+electronics+and+robotics+daily;Turning+curiosity+into+projects" alt="Typing SVG" />
-
-![Electronics](https://img.shields.io/badge/Field-Electronics-0A66C2?style=for-the-badge)
-![C](https://img.shields.io/badge/C-Language-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Robotics](https://img.shields.io/badge/Interest-Robotics-FF6F00?style=for-the-badge)
-![Learning](https://img.shields.io/badge/Status-Always%20Learning-2ea44f?style=for-the-badge)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Embedded_Systems-0A66C2?style=for-the-badge&logo=arduino&logoColor=white" />
+  <img src="https://img.shields.io/badge/Robotics-111111?style=for-the-badge&logo=robotframework&logoColor=white" />
+  <img src="https://img.shields.io/badge/Based_in-Algeria-006233?style=for-the-badge" />
+</p>
 
 ---
 
-## 🧑‍💻 About Me
+### 🔧 About me
+- 🎓 First-year electronics student, building my career in **embedded systems and robotics**
+- 🤖 Member of the **Wameedh club** (robots, embedded systems, competitions)
+- 🏆 Preparing for **Eurobot** with my team, in charge of the hardware side
 
-I'm a first-year **electronics** student who loves turning ideas into working things. I'm deeply into **robotics and electronics**, and I work on deepening my knowledge in this field every single day, with one long-term goal: **to become an expert and build impressive things.**
-
-
-- 🔭 Currently learning:**embedded & electronics **
-- 🌐 I also build **websites and mobile apps** for fun*
-- 🎯 Goal: build robots and electronic systems I'm proud of
 
 ---
 
-## 🛠️ Tech Stack
+### 🛠️ Skills
 
-**Languages & Web**
+**Languages**
+<p>
+  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++_(Arduino)-00979D?style=flat-square&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+</p>
 
-![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+**Hardware & Tools**
+<p>
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wokwi-Simulator-FF6F00?style=flat-square" />
+  <img src="https://img.shields.io/badge/Breadboard_Prototyping-555555?style=flat-square" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white" />
+</p>
 
-**Tools**
+### 🚀 Projects
 
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
-**Interests**
-
-`Robotics` `Electronics` `Embedded Systems` `Web Development` `Mobile Apps`
+| Project | Description | Tech |
+|---|---|---|
+| 🚗 [Line Follower Robot](link) | My first robot: follows a line using sensors and motor control | Arduino, C++ |
+| 🌡️ [Temperature & Humidity Monitor](link) | Reads and displays environment data with a DHT11 | Arduino, DHT11 |
+| 🎛️ [Potentiometer-Controlled Servo](link) | Servo angle controlled by an analog input | Arduino, Wokwi |
+| 💡 [LED Blink Circuit](link) | First circuit: resistor + LED on a breadboard | Arduino, Wokwi |
+| 🐍 [Snake Game in C](link) | Terminal game built to practice C fundamentals | C |
+| 🔄 [Unit Converter](link) | Web app converting temperature and other units | HTML, CSS, JS |
 
 ---
 
 
-## 🤝 Let's Connect
+### 📫 Let's connect
+<p>
+  <a href="[your LinkedIn link]"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:[your email]"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
-
-*"Build something every day, even if it's small."*
-
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=[your-username]&show_icons=true&theme=tokyonight&hide_border=true" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=[your-username]&layout=compact&theme=tokyonight&hide_border=true" height="150" />
+</p>
