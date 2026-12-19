@@ -37,7 +37,8 @@ Engineer me = {
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=c,cpp,arduino,py,html,css,js&theme=dark" /><br><br>
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" /><br><br>
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
 
 </div>
 
@@ -47,6 +48,7 @@ Engineer me = {
 
 | Area | What I work with |
 |---|---|
+| **Microcontrollers** | Arduino (AVR), ESP32 |
 | **Digital I/O** | GPIO, LEDs, buttons, current-limiting resistors |
 | **Interrupts** | Interrupt-driven sensor handling |
 | **Analog** | ADC reading, potentiometers |
@@ -101,7 +103,9 @@ Engineer me = {
 
 <img src="https://streak-stats.demolab.com?user=ouelaamohamed1-lab&theme=tokyonight&hide_border=true" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ouelaamohamed1-lab&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ouelaamohamed1-lab&bg_color=0b132b&color=00d1ff&line=00d1ff&point=ffffff&area=true&area_color=00d1ff&hide_border=true&custom_title=Contribution%20Graph" width="100%" />
+
+<img src="https://raw.githubusercontent.com/ouelaamohamed1-lab/ouelaamohamed1-lab/output/github-snake-dark.svg" width="100%" />
 
 </div>
 
@@ -111,7 +115,7 @@ Engineer me = {
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/ouelaa-mohamed-said-9b0317425/L"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/ouelaa-mohamed-said-9b0317425/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:ouelaamohamed1@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
