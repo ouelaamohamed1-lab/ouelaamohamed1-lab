@@ -104,7 +104,6 @@ Engineer me = {
 
 <img src="https://streak-stats.demolab.com?user=ouelaamohamed1-lab&theme=tokyonight&hide_border=true" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ouelaamohamed1-lab&bg_color=0b132b&color=00d1ff&line=00d1ff&point=ffffff&area=true&area_color=00d1ff&hide_border=true&custom_title=Contribution%20Graph" width="100%" />
 
 <img src="https://raw.githubusercontent.com/ouelaamohamed1-lab/ouelaamohamed1-lab/output/github-snake-dark.svg" width="100%" />
 
