@@ -1,64 +1,119 @@
-<h1 align="center">Hi, I'm Mohamed Said 👋</h1>
-<h3 align="center">Electronics student · Embedded Systems & Robotics enthusiast</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b132b,100:00d1ff&height=220&section=header&text=Mohamed%20Said&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Embedded%20Systems%20%7C%20Robotics%20%7C%20Firmware&descSize=18&descAlignY=58" width="100%" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Embedded_Systems-0A66C2?style=for-the-badge&logo=arduino&logoColor=white" />
-  <img src="https://img.shields.io/badge/Robotics-111111?style=for-the-badge&logo=robotframework&logoColor=white" />
-  <img src="https://img.shields.io/badge/Based_in-Algeria-006233?style=for-the-badge" />
-</p>
+<div align="center">
 
----
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D1FF&center=true&vCenter=true&width=650&lines=Writing+firmware+in+C+and+C%2B%2B;Building+robots+that+sense+and+react;Prototyping+circuits+from+breadboard+to+code;Electronics+student+%7C+Wameedh+Club)](https://git.io/typing-svg)
 
-### 🔧 About me
-- 🎓 First-year electronics student, building my career in **embedded systems and robotics**
-- 🤖 Member of the **Wameedh club** (robots, embedded systems, competitions)
-- 🏆 Preparing for **Eurobot** with my team, in charge of the hardware side
+![Profile views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile+views&color=00d1ff&style=for-the-badge)
 
+</div>
 
 ---
 
-### 🛠️ Skills
+## `> whoami`
 
-**Languages**
-<p>
-  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++_(Arduino)-00979D?style=flat-square&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-</p>
+```c
+typedef struct {
+    const char *name;
+    const char *field;
+    const char *focus[3];
+    const char *club;
+    const char *competition;
+} Engineer;
 
-**Hardware & Tools**
-<p>
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" />
-  <img src="https://img.shields.io/badge/Wokwi-Simulator-FF6F00?style=flat-square" />
-  <img src="https://img.shields.io/badge/Breadboard_Prototyping-555555?style=flat-square" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white" />
-</p>
-
-### 🚀 Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| 🚗 [Line Follower Robot](link) | My first robot: follows a line using sensors and motor control | Arduino, C++ |
-| 🌡️ [Temperature & Humidity Monitor](link) | Reads and displays environment data with a DHT11 | Arduino, DHT11 |
-| 🎛️ [Potentiometer-Controlled Servo](link) | Servo angle controlled by an analog input | Arduino, Wokwi |
-| 💡 [LED Blink Circuit](link) | First circuit: resistor + LED on a breadboard | Arduino, Wokwi |
-| 🐍 [Snake Game in C](link) | Terminal game built to practice C fundamentals | C |
-| 🔄 [Unit Converter](link) | Web app converting temperature and other units | HTML, CSS, JS |
+Engineer me = {
+    .name        = "Mohamed Said",
+    .field       = "Electronics Engineering",
+    .focus       = { "Embedded Systems", "Robotics", "Firmware" },
+    .club        = "Wameedh (robots & embedded systems)",
+    .competition = "Eurobot (hardware team)"
+};
+```
 
 ---
 
+## 🧰 Tech Stack
 
-### 📫 Let's connect
-<p>
-  <a href="[your LinkedIn link]"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:[your email]"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=[your-username]&show_icons=true&theme=tokyonight&hide_border=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=[your-username]&layout=compact&theme=tokyonight&hide_border=true" height="150" />
-</p>
+<img src="https://skillicons.dev/icons?i=c,cpp,arduino,py,html,css,js&theme=dark" /><br><br>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,notion&theme=dark" />
+
+</div>
+
+<details>
+<summary><b>⚡ Embedded & hardware skills (click to expand)</b></summary>
+<br>
+
+| Area | What I work with |
+|---|---|
+| **Digital I/O** | GPIO, LEDs, buttons, current-limiting resistors |
+| **Analog** | ADC reading, potentiometers |
+| **Actuators** | PWM, servo motors, DC motors |
+| **Sensors** | DHT11 (temperature and humidity), IR line sensors |
+| **Prototyping** | Breadboard circuits, Wokwi simulation |
+| **Firmware** | Arduino framework, C/C++ |
+
+</details>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/YOUR_USERNAME/YOUR_REPO">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_REPO&theme=tokyonight&hide_border=true" />
+</a>
+<a href="https://github.com/YOUR_USERNAME/YOUR_REPO">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_REPO&theme=tokyonight&hide_border=true" />
+</a>
+<br>
+<a href="https://github.com/YOUR_USERNAME/YOUR_REPO">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_REPO&theme=tokyonight&hide_border=true" />
+</a>
+<a href="https://github.com/YOUR_USERNAME/YOUR_REPO">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_REPO&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
+
+<details>
+<summary><b>📂 Project details (click to expand)</b></summary>
+<br>
+
+- 🚗 **Line Follower Robot**: IR sensors read the track, firmware adjusts motor speeds in real time to stay on the line.
+- 🌡️ **Temperature & Humidity Monitor**: Arduino + DHT11 reading and displaying environmental data.
+- 🎛️ **Potentiometer-Controlled Servo**: analog input mapped to servo angle (simulated in Wokwi).
+- 💡 **LED Circuit**: first breadboard build with resistor sizing and Arduino control.
+- 🐍 **Snake Game in C**: terminal game written to master C fundamentals.
+
+</details>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+
+</div>
+
+---
+
+## 📫 Connect
+
+<div align="center">
+
+<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d1ff,100:0b132b&height=100&section=footer" width="100%" />
