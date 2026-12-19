@@ -36,9 +36,10 @@ Engineer me = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,arduino,py,html,css,js&theme=dark" /><br><br>
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" /><br><br>
-<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=arduino&theme=dark" />
+<img src="https://raw.githubusercontent.com/ouelaamohamed1-lab/ouelaamohamed1-lab/main/esp32.svg" width="48" height="48" />
+<img src="https://skillicons.dev/icons?i=c,cpp,py,html,css,js&theme=dark" /><br><br>
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
 
 </div>
 
