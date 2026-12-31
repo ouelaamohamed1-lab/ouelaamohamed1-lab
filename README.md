@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/37065867/README.md)
+[README.md](https://github.com/user-attachments/files/37065886/README.md)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b132b,100:00d1ff&height=220&section=header&text=Mohamed%20Said&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Embedded%20Systems%20%7C%20Robotics%20%7C%20Firmware&descSize=18&descAlignY=58" width="100%" />
 
@@ -66,12 +66,15 @@ Engineer me = {
 
 ## 🚀 Featured Projects
 
-| Project | What it does | Built with |
-|---|---|---|
-| ⚡ **Fast Line Follower** | Fast line-following robot with PID control | ESP32, C++ |
-| 🧹 [**DupFinder**](https://github.com/ouelaamohamed1-lab/DupFinder) | Finds duplicate files by content and safely removes extra copies on Windows, Linux and macOS | C |
-| 🐍 [**Snake Game**](https://github.com/ouelaamohamed1-lab/snake-game) | Terminal game written to master the fundamentals | C |
-| 🔄 [**Unit Converter**](https://github.com/ouelaamohamed1-lab/Unit-conversion) | Web app for converting temperature and other units | HTML, CSS, JS |
+<div align="center">
+
+<img src="fast-line-follower.svg" width="420" alt="Fast Line Follower" />
+<a href="https://github.com/ouelaamohamed1-lab/DupFinder"><img src="dupfinder.svg" width="420" alt="DupFinder" /></a>
+<br>
+<a href="https://github.com/ouelaamohamed1-lab/snake-game"><img src="snake-game.svg" width="420" alt="snake-game" /></a>
+<a href="https://github.com/ouelaamohamed1-lab/Unit-conversion"><img src="unit-converter.svg" width="420" alt="Unit-conversion" /></a>
+
+</div>
 
 ---
 
