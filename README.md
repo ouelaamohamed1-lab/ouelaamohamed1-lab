@@ -1,8 +1,10 @@
+[README.md](https://github.com/user-attachments/files/37065867/README.md)
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b132b,100:00d1ff&height=220&section=header&text=Mohamed%20Said&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Embedded%20Systems%20%7C%20Robotics%20%7C%20Firmware&descSize=18&descAlignY=58" width="100%" />
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D1FF&center=true&vCenter=true&width=650&lines=Writing+firmware+in+C+and+C%2B%2B;Building+robots+that+sense+and+react;Prototyping+circuits+from+breadboard+to+code;Electronics+student+%7C+Wameedh+Club)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D1FF&center=true&vCenter=true&width=650&lines=Writing+firmware+in+C+and+C%2B%2B;Building+robots+that+sense+and+react;Prototyping+circuits+from+breadboard+to+code;Working+toward+embodied+AI)](https://git.io/typing-svg)
 
 ![Profile views](https://komarev.com/ghpvc/?username=ouelaamohamed1-lab&label=Profile+views&color=00d1ff&style=for-the-badge)
 
@@ -17,16 +19,14 @@ typedef struct {
     const char *name;
     const char *field;
     const char *focus[3];
-    const char *club;
-    const char *competition;
+    const char *goal;
 } Engineer;
 
 Engineer me = {
-    .name        = "Mohamed Said",
-    .field       = "Electronics Engineering",
-    .focus       = { "Embedded Systems", "Robotics", "Firmware" },
-    .club        = "Wameedh (robots & embedded systems)",
-    .competition = "Eurobot (hardware team)"
+    .name  = "Mohamed Said",
+    .field = "Electrical and Electronics Engineering (student)",
+    .focus = { "Embedded Systems", "Robotics", "Firmware" },
+    .goal  = "Embodied AI"
 };
 ```
 
@@ -49,7 +49,8 @@ Engineer me = {
 
 | Area | What I work with |
 |---|---|
-| **Microcontrollers** | Arduino (AVR), ESP32 |
+| **Microcontrollers** | Arduino (AVR), ESP32, STM32 (learning) |
+| **Control** | PID |
 | **Digital I/O** | GPIO, LEDs, buttons, current-limiting resistors |
 | **Interrupts** | Interrupt-driven sensor handling |
 | **Analog** | ADC reading, potentiometers |
@@ -57,6 +58,7 @@ Engineer me = {
 | **Sensors** | IR line sensors, DHT11 (temperature and humidity) |
 | **Prototyping** | Breadboard circuits, Wokwi simulation |
 | **Firmware** | Arduino framework, C/C++ |
+| **Vision** | Computer vision with Python (learning) |
 
 </details>
 
@@ -64,34 +66,12 @@ Engineer me = {
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
-<a href="https://github.com/ouelaamohamed1-lab/line-follower-robot-with-Arduino">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ouelaamohamed1-lab&repo=line-follower-robot-with-Arduino&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/ouelaamohamed1-lab/DupFinder">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ouelaamohamed1-lab&repo=DupFinder&theme=tokyonight&hide_border=true" />
-</a>
-<br>
-<a href="https://github.com/ouelaamohamed1-lab/snake-game">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ouelaamohamed1-lab&repo=snake-game&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/ouelaamohamed1-lab/Unit-conversion">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ouelaamohamed1-lab&repo=Unit-conversion&theme=tokyonight&hide_border=true" />
-</a>
-
-</div>
-
-<details>
-<summary><b>📂 Project details (click to expand)</b></summary>
-<br>
-
-- 🚗 **Line Follower Robot**: Arduino, 3 IR sensors and an L298N motor driver. Interrupt-driven control, tuned to reduce oscillation.
-- 🧹 **DupFinder**: fast command-line tool in C that finds duplicate files by content (not by name) and safely removes extra copies. Works on Windows, Linux and macOS.
-- 🐍 **Snake Game**: terminal game written in C to master the fundamentals.
-- 🔄 **Unit Converter**: web app for converting temperature and other units.
-
-</details>
+| Project | What it does | Built with |
+|---|---|---|
+| ⚡ **Fast Line Follower** | Fast line-following robot with PID control | ESP32, C++ |
+| 🧹 [**DupFinder**](https://github.com/ouelaamohamed1-lab/DupFinder) | Finds duplicate files by content and safely removes extra copies on Windows, Linux and macOS | C |
+| 🐍 [**Snake Game**](https://github.com/ouelaamohamed1-lab/snake-game) | Terminal game written to master the fundamentals | C |
+| 🔄 [**Unit Converter**](https://github.com/ouelaamohamed1-lab/Unit-conversion) | Web app for converting temperature and other units | HTML, CSS, JS |
 
 ---
 
@@ -103,7 +83,6 @@ Engineer me = {
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ouelaamohamed1-lab&layout=compact&theme=tokyonight&hide_border=true" />
 
 <img src="https://streak-stats.demolab.com?user=ouelaamohamed1-lab&theme=tokyonight&hide_border=true" />
-
 
 <img src="https://raw.githubusercontent.com/ouelaamohamed1-lab/ouelaamohamed1-lab/output/github-snake-dark.svg" width="100%" />
 
